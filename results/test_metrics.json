@@ -1,0 +1,11 @@
+{
+  "test_loss": 2.960599452694119,
+  "perplexity": 19.309543444656224,
+  "top1_accuracy": 0.2889557846277316,
+  "top5_accuracy": 0.6003521825469736,
+  "tokens_per_second": 230457.27372073662,
+  "total_tokens": 680329,
+  "elapsed_time": 2.952083000098355,
+  "total_params": 3650304,
+  "trainable_params": 3650304
+}

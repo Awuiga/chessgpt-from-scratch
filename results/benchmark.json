@@ -1,0 +1,38 @@
+{
+  "prediction_metrics": {
+    "total_tokens": 680329,
+    "random_accuracy": 0.06266703788395428,
+    "raw_accuracy": 0.2889557846277316,
+    "masked_accuracy": 0.32277765610461995,
+    "raw_legal_rate": 0.8641657198208513,
+    "raw_illegal_rate": 0.13583428017914867,
+    "masked_legal_rate": 1.0,
+    "legal_probability_mass": 0.6976626097841713
+  },
+  "generation_metrics": {
+    "random": {
+      "num_games": 200,
+      "avg_legal_moves": 63.825,
+      "illegal_games": 0,
+      "illegal_game_rate": 0.0,
+      "games_without_illegal_moves": 200,
+      "avg_moves_before_failure": null
+    },
+    "raw": {
+      "num_games": 200,
+      "avg_legal_moves": 25.985,
+      "illegal_games": 199,
+      "illegal_game_rate": 0.995,
+      "games_without_illegal_moves": 1,
+      "avg_moves_before_failure": 25.92964824120603
+    },
+    "masked": {
+      "num_games": 200,
+      "avg_legal_moves": 63.68,
+      "illegal_games": 0,
+      "illegal_game_rate": 0.0,
+      "games_without_illegal_moves": 200,
+      "avg_moves_before_failure": null
+    }
+  }
+}
